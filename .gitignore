@@ -1,0 +1,8 @@
+venv/
+data/
+__pycache__/
+*.pt
+*.dylib
+*.so
+*.dll
+*.tar.gz
